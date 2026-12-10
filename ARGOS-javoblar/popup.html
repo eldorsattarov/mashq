@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<style>
+body{width:400px;margin:0;font:14px/1.45 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1f2328}
+header{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;align-items:center;padding:10px 12px;background:#1a7f37;color:#fff}
+header h1{font-size:15px;margin:0}
+label.sw{display:flex;gap:6px;align-items:center;font-size:12px;cursor:pointer}
+.wrap{padding:10px 12px}
+textarea{width:100%;box-sizing:border-box;height:60px;padding:8px;border:1px solid #d0d7de;border-radius:8px;font:inherit;resize:vertical}
+.r{border:1px solid #d0d7de;border-radius:8px;margin-top:10px;overflow:hidden}
+.a{background:#dafbe1;padding:8px 10px;font-weight:600}
+.a b{background:#1a7f37;color:#fff;border-radius:5px;padding:1px 7px;margin-right:6px}
+.w{background:#fff8c5;padding:4px 10px;font-size:12px}
+.q{padding:6px 10px;font-size:12px;color:#57606a}
+.hint{font-size:12px;color:#57606a;margin-top:8px}
+</style></head>
+<body>
+<header><h1>ARGOS javoblar</h1><div style="display:grid;gap:4px"><label class="sw"><input type="checkbox" id="on"> Javoblar yoqilgan</label><label class="sw"><input type="checkbox" id="unl"> Matn belgilashni ochish</label></div></header>
+<div class="wrap">
+  <textarea id="s" placeholder="Savoldan bir qismini yozing (kirill yoki lotinda)..."></textarea>
+  <div id="out"></div>
+  <div class="hint">Saytda savol matnini sichqoncha bilan belgilang — javob yonida chiqadi. Bazada 2418 ta savol.</div>
+</div>
+<script src="data.js"></script>
+<script src="matcher.js"></script>
+<script src="popup.js"></script>
+</body></html>
